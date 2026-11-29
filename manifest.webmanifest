@@ -1,6 +1,6 @@
 {
-  "name": "My Music · 私人音樂空間",
-  "short_name": "My Music",
+  "name": "My Favorite · 私人學習空間",
+  "short_name": "My Favorite",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -17,5 +17,6 @@
       "sizes": "512x512",
       "type": "image/png"
     }
-  ]
+  ],
+  "id": "./"
 }
